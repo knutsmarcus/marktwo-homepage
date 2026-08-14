@@ -34,9 +34,8 @@
 
   /* Alpha ramps used below */
   --linen-70: rgba(228, 221, 211, 0.7);
-  --linen-35: rgba(228, 221, 211, 0.35);
+  --linen-50: rgba(228, 221, 211, 0.5);
   --linen-25: rgba(228, 221, 211, 0.25);
-  --linen-20: rgba(228, 221, 211, 0.2);
   --linen-08: rgba(228, 221, 211, 0.08);
   --gold-50: rgba(184, 155, 106, 0.5);
 
@@ -46,13 +45,15 @@
   --surface-hairline: var(--color-sand);
   --text-heading: var(--color-forest);
   --text-body: var(--color-moss);
+  /* Darkened gold for text on light surfaces — --color-gold itself is
+     only ~2:1 against linen, well under the WCAG AA 4.5:1 floor */
+  --accent-ink: #6E5730;
 
   /* Semantic — dark surfaces */
   --surface-dark: var(--color-forest-deep);
   --surface-dark-alt: var(--color-forest);
   --text-heading-on-dark: var(--color-linen);
   --text-body-on-dark: var(--linen-70);
-  --text-muted-on-dark: var(--linen-35);
 
   /* Semantic — accent */
   --accent: var(--color-gold);
@@ -187,7 +188,7 @@ p { margin: 0; }
   flex-wrap: wrap;
   gap: var(--space-4);
   font-size: 0.85rem;
-  color: var(--text-muted-on-dark);
+  color: var(--text-body-on-dark);
 }
 .footer-inner .logo { height: 20px; opacity: 0.6; }
 .footer-links { display: flex; gap: var(--space-6); flex-wrap: wrap; }
@@ -344,7 +345,9 @@ p { margin: 0; }
   margin-bottom: var(--space-2);
 }
 .team-role {
-  color: var(--accent);
+  /* accent-hover (gold-light), not accent — plain gold is only 4.32:1 on
+     the lighter of the two card surfaces, under the 4.5:1 AA floor */
+  color: var(--accent-hover);
   font-family: var(--font-sans);
   font-size: 0.85rem;
   font-weight: 500;
@@ -358,13 +361,13 @@ p { margin: 0; }
   margin-bottom: var(--space-6);
 }
 .team-link {
-  color: var(--accent);
+  color: var(--accent-hover);
   font-family: var(--font-sans);
   font-size: 0.85rem;
   font-weight: 500;
   text-decoration: none;
 }
-.team-link:hover { color: var(--accent-hover); }
+.team-link:hover { text-decoration: underline; }
 @media (max-width: 900px) {
   .team-grid { grid-template-columns: 1fr; }
 }
@@ -391,7 +394,9 @@ p { margin: 0; }
   color: var(--text-heading);
 }
 .work-meta {
-  color: var(--accent);
+  /* accent-ink, not accent — plain gold is only ~2:1 on linen, far under
+     the 4.5:1 AA floor for this size of text */
+  color: var(--accent-ink);
   font-family: var(--font-sans);
   font-size: 0.78rem;
   font-weight: 600;
@@ -438,13 +443,13 @@ p { margin: 0; }
 .contact-form label {
   font-family: var(--font-sans);
   font-size: 0.85rem;
-  color: var(--text-muted-on-dark);
+  color: var(--text-body-on-dark);
 }
 .contact-form input[type="text"],
 .contact-form input[type="email"],
 .contact-form textarea {
   background: var(--color-forest-deep);
-  border: 1px solid var(--linen-20);
+  border: 1px solid var(--linen-50);
   border-radius: var(--radius-card);
   padding: 0.7rem 0.9rem;
   color: var(--text-heading-on-dark);
@@ -466,8 +471,8 @@ p { margin: 0; }
   font-size: 0.9rem;
   min-height: 1.2em;
 }
-.form-status.success { color: var(--accent); }
-.form-status.error { color: #D98B6E; }
+.form-status.success { color: var(--accent-hover); }
+.form-status.error { color: #E39A78; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 720px) {
