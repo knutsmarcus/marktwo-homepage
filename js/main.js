@@ -3,14 +3,15 @@ const status = document.getElementById('form-status');
 
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
-  status.textContent = 'Sending…';
-  status.className = 'form-status';
 
   const formData = new FormData(form);
 
   if (formData.get('botcheck')) {
     return;
   }
+
+  status.textContent = 'Sending…';
+  status.className = 'form-status';
 
   try {
     const response = await fetch('https://api.web3forms.com/submit', {
@@ -25,11 +26,11 @@ form.addEventListener('submit', async (event) => {
       status.className = 'form-status success';
       form.reset();
     } else {
-      status.textContent = 'Something went wrong. Please try again or email us directly.';
+      status.textContent = "Something went wrong. Please try again or reach us via LinkedIn (see the Team section).";
       status.className = 'form-status error';
     }
   } catch (error) {
-    status.textContent = 'Something went wrong. Please try again or email us directly.';
+    status.textContent = "Something went wrong. Please try again or reach us via LinkedIn (see the Team section).";
     status.className = 'form-status error';
   }
 });
