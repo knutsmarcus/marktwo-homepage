@@ -109,7 +109,24 @@
         </div>
       </div>
     </section>
-    <!-- SECTION:CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Get in touch</h2>
+        <p class="contact-intro">Have a project, a question, or want to know more about what we do? Send us a note.</p>
+        <form id="contact-form" class="contact-form">
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+          <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button type="submit" class="button button-solid">Send</button>
+          <p id="form-status" class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
