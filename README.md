@@ -6,8 +6,8 @@ Static one-page site (plain HTML/CSS/JS, no build step). See `docs/superpowers/s
 
 1. ~~**Web3Forms key**~~ — done. The real access key is set in `index.html`'s contact form.
 2. **Real headshots** — replace `assets/images/marcus.svg` and `assets/images/hazel.svg` with real photos (or Figma-exported versions), updating the `src` attributes in the Team section if filenames change.
-3. **Vercel deployment** — connect this repo/directory to a Vercel project and deploy. `vercel.json` already ships the security headers (CSP, X-Frame-Options, etc). Confirm before deploying to production or repointing DNS.
-4. **DNS cutover** — repoint `marktwo.se` from one.com to Vercel once the preview deployment has been reviewed and approved.
+3. ~~**Vercel deployment**~~ — done. Live at https://marktwo-homepage.vercel.app, deploying automatically from `main` on [github.com/knutsmarcus/marktwo-homepage](https://github.com/knutsmarcus/marktwo-homepage). `vercel.json`'s security headers (CSP, X-Frame-Options, etc) are confirmed live.
+4. **DNS cutover** — repoint `marktwo.se` from one.com to Vercel once the deployment above has been reviewed and approved.
 
 ## Visual system
 
