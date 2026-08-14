@@ -14,9 +14,11 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header" id="site-header">
     <div class="container nav-inner">
-      <a href="#hero" class="logo">Mark Two</a>
+      <a href="#hero" aria-label="Mark Two — home">
+        <img src="assets/logos/marktwo-logo-clean.svg" alt="Mark Two" class="logo">
+      </a>
       <nav class="site-nav" aria-label="Primary">
         <a href="#who-we-are">Who we are</a>
         <a href="#services">What we offer</a>
@@ -137,8 +139,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; 2026 Mark Two AB. Barcelona, Spain.</p>
-      <p><a href="#contact">Get in touch</a></p>
+      <img src="assets/logos/marktwo-logo-clean.svg" alt="Mark Two" class="logo">
+      <div class="footer-links">
+        <p>&copy; 2026 Mark Two AB. Barcelona, Spain.</p>
+        <p><a href="#contact">Get in touch</a></p>
+      </div>
     </div>
   </footer>
 

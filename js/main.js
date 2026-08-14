@@ -1,3 +1,10 @@
+const siteHeader = document.getElementById('site-header');
+const onHeaderScroll = () => {
+  siteHeader.classList.toggle('is-scrolled', window.scrollY > 60);
+};
+window.addEventListener('scroll', onHeaderScroll, { passive: true });
+onHeaderScroll();
+
 const form = document.getElementById('contact-form');
 const status = document.getElementById('form-status');
 
