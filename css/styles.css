@@ -156,12 +156,12 @@ p { margin: 0; }
 }
 .logo {
   display: block;
-  height: 28px;
+  height: 42px;
   filter: brightness(0) invert(1);
   transition: height var(--duration-chrome) var(--ease);
 }
 .site-header.is-scrolled .logo {
-  height: 22px;
+  height: 32px;
 }
 .site-nav {
   display: flex;
