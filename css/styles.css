@@ -315,63 +315,6 @@ p { margin: 0; }
   .service-grid { grid-template-columns: 1fr; }
 }
 
-/* ---------- Team: light section, dark photographic cards ---------- */
-.team {
-  background: var(--surface-raised);
-}
-.team-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: var(--space-8);
-}
-.team-card {
-  background: var(--surface-dark);
-  border-radius: var(--radius-card);
-  padding: var(--space-10);
-}
-.team-card:nth-child(2) { background: var(--surface-dark-alt); }
-.team-photo {
-  width: 96px;
-  height: 96px;
-  border-radius: var(--radius-pill);
-  object-fit: cover;
-  margin-bottom: var(--space-6);
-  background: var(--color-forest-mid);
-}
-.team-card h3 {
-  color: var(--text-heading-on-dark);
-  font-size: 1.2rem;
-  font-weight: 400;
-  margin-bottom: var(--space-2);
-}
-.team-role {
-  /* accent-hover (gold-light), not accent — plain gold is only 4.32:1 on
-     the lighter of the two card surfaces, under the 4.5:1 AA floor */
-  color: var(--accent-hover);
-  font-family: var(--font-sans);
-  font-size: 0.85rem;
-  font-weight: 500;
-  margin-bottom: var(--space-4);
-}
-.team-card p:not(.team-role) {
-  color: var(--text-body-on-dark);
-  font-size: 0.95rem;
-  font-weight: 300;
-  line-height: var(--leading-body);
-  margin-bottom: var(--space-6);
-}
-.team-link {
-  color: var(--accent-hover);
-  font-family: var(--font-sans);
-  font-size: 0.85rem;
-  font-weight: 500;
-  text-decoration: none;
-}
-.team-link:hover { text-decoration: underline; }
-@media (max-width: 900px) {
-  .team-grid { grid-template-columns: 1fr; }
-}
-
 /* ---------- Selected work: light ---------- */
 .work {
   background: var(--surface-page);
